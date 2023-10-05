@@ -10,6 +10,17 @@ Chapecó, 04 de Outubro de 2023
 Introdução
 Resumo do Projeto (Descrição textual)
 Descreve-se aqui o sistema a ser desenvolvido.
+Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de software)
+Descreve-se aqui uma primeira visão das tecnologias para desenvolvimento do projeto de software.
+Plataforma de operação (O equipamento do cliente/usuário do sistema)
+Descreve-se aqui uma primeira visão das tecnologias para operacionalização.
+Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
+Descreve-se aqui a definição de todas as siglas, abreviações e termos usados.
+Perspectiva do produto
+Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
+Identificam-se aqui os modos requeridos de operação, tais como: Back-End-Front-End, Móvel, Stand-Alone, ...
+Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação, ambiente de operação crítica como indústria, automação, protocolos de comunicação específicos)
+Definem-se aqui possíveis requisitos de adaptação do produto aos ambientes particulares onde ele será implantado. Por exemplo, parâmetros e métodos de configuração requeridos para ambientes específicos devem ser descritos aqui.
 
 
 
