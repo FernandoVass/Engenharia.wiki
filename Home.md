@@ -1,6 +1,6 @@
 ## UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 
-<tbody style="width=25%; border: 2px solid black;">
+<tbody style="width: 25%; border: 2px solid black;">
   <tr>
     <td>
       <img 
