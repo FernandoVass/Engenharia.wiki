@@ -1,12 +1,19 @@
 ## UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 
 <tbody style="width: 25%; border: 2px solid black;">
-      <img 
-        src="https://github.com/FernandoVass/Engenharia/blob/main/BRASAO_UNO_AZUL.png" align=right; width="75"; height="85"/>
-  
+<tr>
+<td>
+<img
+src=https://github.com/radamesp7/UnoEngenharia-I-
+2023/blob/main/BRASAO_UNO_AZUL.png align=right
+width="70"
+height="85"/>
+</td>
+</tr>
+<tr>
+</tbody>
 
 ## ESCOLA POLITÉCNICA
-</tbody>
 ## ENGENHARIA DE SOFTAWRARE
 
 Fernando Vassoler Nunes
