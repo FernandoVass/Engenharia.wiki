@@ -21,6 +21,9 @@ height="85"/>
 **Fernando Vassoler Nunes**
 
 ## Chapecó, 04 de Outubro de 2023
+
+***
+
 # 1. Introdução
 ## 1.1 Resumo do Projeto (Descrição textual)
 **1.1.1(Descrição textual)**
@@ -28,10 +31,10 @@ O sistema se inicia quando chega os produtos para o estoque. O estoquista regist
 consultar o estoque do sistema para algum pedido que o cliente não encontre na loja. Caso não tenha o produto na loja mas tenha no estoque o caixa pede para o estoquista buscar o produto.
 Após a compra o sistema encerra o procedimento de baixas. E o cliente sai com sua compra.
 
-**1.1.2 Características gerais do "Sistema de Compra de Matéria Prima - SCMP e
-Sistema de Compra de Lanches - SCL".**
+**1.1.2 Características gerais do "Sistema de Estoque de Ferramentas - SCEF".**
 ## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de
 software)
+
 ## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
 ## 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
 ## 1.5 Perspectiva do produto
