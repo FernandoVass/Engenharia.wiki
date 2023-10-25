@@ -1,12 +1,12 @@
 ## UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 
 <tbody style="width: 25%; border: 2px solid black;">
-  <tr>
+  <th>
     <td>
       <img 
         src="https://github.com/FernandoVass/Engenharia/blob/main/BRASAO_UNO_AZUL.png" align=right; width="75"; height="85"/>
     </td>
-  </tr>
+  </th>
 </tbody>
 
 ## ESCOLA POLITÉCNICA
