@@ -4,7 +4,7 @@
   <tr>
     <td>
       <img 
-        src=https://github.com/FernandoVass/Engenharia/blob/main/BRASAO_UNO_AZUL.png align=rigth; width="45"; heigh="55"/>
+        src=https://github.com/FernandoVass/Engenharia/blob/main/BRASAO_UNO_AZUL.png align=right; width="75"; heigh="85"/>
     </td>
   </tr>
 </tbody>
