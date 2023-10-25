@@ -4,8 +4,7 @@
 <tr>
 <td>
 <img
-src=https://github.com/radamesp7/UnoEngenharia-I-
-2023/blob/main/BRASAO_UNO_AZUL.png align=right
+src=https://github.com/FernandoVass/Engenharia/blob/main/BRASAO_UNO_AZUL.png align=right
 width="70"
 height="85"/>
 </td>
