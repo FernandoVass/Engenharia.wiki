@@ -32,10 +32,55 @@ consultar o estoque do sistema para algum pedido que o cliente não encontre na 
 Após a compra o sistema encerra o procedimento de baixas. E o cliente sai com sua compra.
 
 **1.1.2 Características gerais do "Sistema de Estoque de Ferramentas - SCEF".**
+   Sistema de:
+ - Controle de mercadorias;
+ - Vendas totais;
+ - Produtos mais ou menos vendidos;
+ - Produtos em estoque;
+ - Alerta de reposição de mercadorias;
+
 ## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de
 software)
+**JavaScript:**
+> IDE: Visual Studio Code.
+> Frameworks: React para desenvolvimento de interfaces de usuário interativas.
+> Gerenciador de pacotes: npm (Node Package Manager) para gerenciar dependências.
+> Banco de dados: MySQL.
+
+**Desenvolvedor/es:**
+Desenvolvedor Full Stack, Desenvolvedor Mobile, Desenvolvedor de Banco de
+Dados, Gerente de Projeto, Engenheiro-Arquiteto de Software, Analista de Testes,
+com único desenvolvedor assumindo estes múltiplos papéis.
 
 ## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
+1. Operação em Computadores:
+> Hardware: Processador Intel Core i5, 8 GB de RAM, disco rígido de 500 GB.
+> Sistema Operacional: Windows 10, macOSX, Ubuntu Linux.
+> Navegador Web: Google Chrome, Mozilla Firefox, Microsoft Edge.
+> Banco de Dados: MySQL.
+> Linguagens de Programação: Python, JavaScript, Ruby.
+ Frameworks e Bibliotecas: Django (Python), React (JavaScript), Ruby on Rails
+(Ruby).
+2. Operação para Dispositivos Móveis:
+> Hardware: Processador Qualcomm Snapdragon, 4 GB de RAM, armazenamento
+interno de 64 GB.
+> Sistema Operacional: Android, iOS.
+> Navegador Web: Google Chrome, Safari.
+> Banco de Dados: SQLite.
+> Linguagens de Programação: Python, JavaScript, Ruby.
+> Frameworks e Bibliotecas: Django (Python), React Native (JavaScript),
+RubyMotion (Ruby).
+3. Operação para Servidores Web:
+> Hardware: Servidores em nuvem.
+> Sistema Operacional: Linux Ubuntu Server.
+> Servidor Web: Nginx, Apache.
+&gt; Banco de Dados: MySQL.
+&gt; Linguagens de Programação: Python, JavaScript, Ruby.
+&gt; Frameworks e Bibliotecas: Django (Python), Node.js (JavaScript), Ruby on Rails
+(Ruby).
+A plataforma de operação deve ser suficiente para atender a uma variedade de
+dispositivos, garantindo a acessibilidade e a usabilidade do sistema para o maior
+número possível de usuários.
 ## 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
 ## 1.5 Perspectiva do produto
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
