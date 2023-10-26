@@ -61,16 +61,7 @@ com único desenvolvedor assumindo estes múltiplos papéis.
 > Linguagens de Programação: Python, JavaScript, Ruby.
  Frameworks e Bibliotecas: Django (Python), React (JavaScript), Ruby on Rails
 (Ruby).
-2. Operação para Dispositivos Móveis:
-> Hardware: Processador Qualcomm Snapdragon, 4 GB de RAM, armazenamento
-interno de 64 GB.
-> Sistema Operacional: Android, iOS.
-> Navegador Web: Google Chrome, Safari.
-> Banco de Dados: SQLite.
-> Linguagens de Programação: Python, JavaScript, Ruby.
-> Frameworks e Bibliotecas: Django (Python), React Native (JavaScript),
-RubyMotion (Ruby).
-3. Operação para Servidores Web:
+2. Operação para Servidores Web:
 > Hardware: Servidores em nuvem.
 > Sistema Operacional: Linux Ubuntu Server.
 > Servidor Web: Nginx, Apache.
@@ -81,16 +72,84 @@ RubyMotion (Ruby).
 A plataforma de operação deve ser suficiente para atender a uma variedade de
 dispositivos, garantindo a acessibilidade e a usabilidade do sistema para o maior
 número possível de usuários.
+
 ## 1.4 Definições e siglas (quaisquer siglas utilizadas no domínio, do vocabulário do usuário)
+
 ## 1.5 Perspectiva do produto
+
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
+
+**Modo de operação baseado em interface gráfica de usuário (GUI):** o sistema é acessado por meio de uma interface gráfica interativa, como botões, menus e janelas.
+Exemplo: selecionar itens do menu, passar a compra e visualizar o estoque.
+
 ### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação,
 ambiente de operação crítica como indústria, automação, protocolos de comunicação
 específicos)
+
 ## 1.6 Funções do produto (Funções básicas, R1.1 ..., R1.2 ... No geral, o que o sistema deve fazer?)
+ - R1.0 Obter valor total no dia.
+ - R1.1 Melhorar eficiência do estoque, evitando falta de produtos ou excesso produtos.
+ - R1.2 Consultar produtos retidos no estoque.
+ - R1.3 Relatório mensal de vendas, exemplo: produto mais vendido, produto menos vendido, produto em crescimento, produto em descendência.
+ - R1.4 Entrada de produtos em estoque.
+ - R1.5 Qual funcionário deu entrada no estoque.
+ - R1.6 Qual funcionário deu saída do produto.
+ - R1.7 Quantidade de produtos que estão na loja.
+ - R1.8 Produto em falta no estoque.
+ - R1.9 Produtos em excesso no estoque.
+ - R1.10 Número de compras feitas.
+ - R1.11 Média de compra por cliente.
+
 ## 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades
 no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
-Principais características dos grupos de usuários esperados:
+## Principais características dos grupos de usuários esperados:
+
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> <!--
+Aplicando Azul Marinho em todo o conteúdo da tabela -->;
+<thead style="width: 25%; border: 2px solid black;">
+<th style="width: 25%; border: 2px solid black;">
+Usuários
+</th>
+<th style="width: 25%; border: 2px solid black;">
+Descrição
+</th>
+</thead>
+<tbody style="width: 25%; border: 2px solid black;">
+<tr>
+<td style="'Width: 25%; border: 2px solid black;">
+Clientes:
+</td>
+<td style="width: 25%; border: 2px solid black;">
+Os usuários finais que acessam o sistema para fazer pedidos de
+lanches. Os clientes terão acesso a funcionalidades específicas do sistema, como
+visualizar o cardápio, fazer pedidos, acompanhar o status dos pedidos e fazer
+pagamentos. Os clientes podem usar o sistema com frequência variável,
+dependendo de sua preferência e necessidade de fazer pedidos de lanches.
+Podem variar em nível de instrução, desde usuários com nível básico, até usuários
+com nível de instrução mais elevado. Conhecimento básico sobre o processo de
+fazer pedidos de lanches, como selecionar itens, personalizar pedidos e
+acompanhar o status dos pedidos.
+</td>
+</tr>
+
+<tr>
+<td style="width: 25%; border: 2px solid black;">
+Atendentes/Cozinheiro/as
+</td>
+<td style="width: 25%; border: 2px solid black;">
+Os funcionários responsáveis por receber os pedidos dos clientes e
+gerenciar o processo de preparação e entrega dos lanches. Os atendentes terão
+acesso a funcionalidades adicionais, como confirmar pedidos, atualizar o status
+dos pedidos e gerenciar o estoque. Os atendentes usarão o sistema de forma
+contínua durante o horário de trabalho para gerenciar os pedidos e o fluxo de
+trabalho. Nível de instrução médio ou equivalente. Bom conhecimento do processo
+de negócio de atendimento de pedidos de lanches e sejam proficientes em
+informática para realizar suas tarefas diárias.
+</td>
+</tr>
+</tbody>
+</table>
+
 ## 1.8 Restrições (Lei Geral de proteção de dados, etc...)
 ## 1.9 Hipóteses de trabalho (Sistema operacional, versão de ferramentas de software, licenças de
 bibliotecas e de sub-sistemas)
