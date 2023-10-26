@@ -117,18 +117,10 @@ Descrição
 <tbody style="width: 25%; border: 2px solid black;">
 <tr>
 <td style="'Width: 25%; border: 2px solid black;">
-Clientes:
+Caixa
 </td>
 <td style="width: 25%; border: 2px solid black;">
-Os usuários finais que acessam o sistema para fazer pedidos de
-lanches. Os clientes terão acesso a funcionalidades específicas do sistema, como
-visualizar o cardápio, fazer pedidos, acompanhar o status dos pedidos e fazer
-pagamentos. Os clientes podem usar o sistema com frequência variável,
-dependendo de sua preferência e necessidade de fazer pedidos de lanches.
-Podem variar em nível de instrução, desde usuários com nível básico, até usuários
-com nível de instrução mais elevado. Conhecimento básico sobre o processo de
-fazer pedidos de lanches, como selecionar itens, personalizar pedidos e
-acompanhar o status dos pedidos.
+O sistema utilizado pelo caixa será a saída dos produtos da loja,
 </td>
 </tr>
 
