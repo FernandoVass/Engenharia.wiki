@@ -152,11 +152,13 @@ bibliotecas e de sub-sistemas)
 ## 2.2 Requisitos funcionais
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
 
+O sistema se inicia quando o o atendente abre o seu caixa. O cliente pede ou da o produto para o caixa passar. Cliente paga conforme a ferramenta, pega seu produto e vai embora. O sistema da baixa do produto no sistema e envia esses informações para o estoque.
+
 </td>
 </tr>
 <tr>
 <td style="width: 25%; border: 2px solid black;">
-<img src=https://github.com/FernandoVass/Engenharia/blob/main/CasodeUsoIMG.png?raw=true align=middle>
+<img src=https://github.com/FernandoVass/Engenharia/blob/main/metamodelagemIMG.png?raw=true align=middle>
 </td>
 </tr>
 <tr>
