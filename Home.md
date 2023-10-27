@@ -152,12 +152,22 @@ bibliotecas e de sub-sistemas)
 ## 2.2 Requisitos funcionais
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
 
-IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements
-Specifications.
-IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering 
-Life cycle processes — Requirements engineering
-OBSERVAÇÃO: Os itens deste modelo de especificação, recomendado pela IEEE, poderão ser co
+</td>
+</tr>
+<tr>
+<td style="width: 25%; border: 2px solid black;">
+<img src=https://github.com/FernandoVass/Engenharia/blob/main/CasodeUsoIMG.png?raw=true align=middle>
+</td>
+</tr>
+<tr>
+<td style="width: 25%; border: 2px solid black">
+
+</td>
+</tr>
+</tbody>
+</table>
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
+
 #### 2.2.2.1 Caso de Uso expandido "Solicitar Lanche":
 #### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar
 Lanche, Item 2.2.2.1:
