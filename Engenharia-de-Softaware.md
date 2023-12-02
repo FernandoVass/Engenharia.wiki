@@ -29,7 +29,7 @@ height="85"/>
 **1.1.1(Descrição textual)**
 O sistema se inicia quando chega os produtos para o estoque. O estoquista registra os produtos no sistema. Após a chegada do cliente o caixa tem 2 opções, passar a compra do cliente ou 
 consultar o estoque do sistema para algum pedido que o cliente não encontre na loja. Caso não tenha o produto na loja mas tenha no estoque o caixa pede para o estoquista buscar o produto.
-Após a compra o sistema encerra o procedimento de baixas. E o cliente sai com sua compra.
+Após a compra o sistema dá a baixa no produto e se encerra a operação. E o cliente sai com sua compra.
 
 **1.1.2 Características gerais do "Sistema de Estoque de Ferramentas - SCEF".**
    Sistema de:
