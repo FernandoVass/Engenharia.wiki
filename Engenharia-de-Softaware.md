@@ -120,7 +120,7 @@ Descrição
 Caixa
 </td>
 <td style="width: 25%; border: 2px solid black;">
-O sistema utilizado pelo caixa será a saída dos produtos da loja,
+O caixa vai usar o sistema para dar baixa dos produtos vendidos e para consultar o estoque da loja.
 </td>
 </tr>
 
