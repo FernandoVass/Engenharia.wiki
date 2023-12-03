@@ -27,17 +27,22 @@ height="85"/>
 # 1. Introdução
 ## 1.1 Resumo do Projeto (Descrição textual)
 **1.1.1(Descrição textual)**
-O sistema se inicia quando chega os produtos para o estoque. O estoquista registra os produtos no sistema. Após a chegada do cliente o caixa tem 2 opções, passar a compra do cliente ou 
+SISTEMA DE CONTROLE DE ESTOQUE DE FERRAMENTAS - SCEF: O sistema se inicia quando chega os produtos para o estoque. O estoquista registra os produtos no sistema. Após a chegada do cliente o caixa tem 2 opções, passar a compra do cliente ou 
 consultar o estoque do sistema para algum pedido que o cliente não encontre na loja. Caso não tenha o produto na loja mas tenha no estoque o caixa pede para o estoquista buscar o produto.
 Após a compra o sistema dá a baixa no produto e se encerra a operação. E o cliente sai com sua compra.
 
 **1.1.2 Características gerais do "Sistema de Estoque de Ferramentas - SCEF".**
-   Sistema de:
- - Controle de mercadorias;
- - Vendas totais;
- - Produtos mais ou menos vendidos;
- - Produtos em estoque;
- - Alerta de reposição de mercadorias;
+O "Sistema de controle de estoque e ferramentas - SCEF" é uma iniciativa projetada para aprimorar a experiência dos clientes e otimizar a eficiência operacional em estabelecimentos de ferramentas. Este sistema abrangente foi desenvolvido com o intuito de proporcionar uma solução integral que beneficie tanto os clientes finais quanto os funcionários da organização.
+
+O SCEF visa atender a uma ampla gama de clientes, desde aqueles com conhecimento básico de tecnologia até os mais proficientes, assegurando uma experiência de compra acessível e agradável para todos. Os clientes desempenham um papel crucial no processo de compra, e o sistema foi projetado considerando suas necessidades e expectativas.
+
+Os objetivos estabelecidos para o SCEF abrangem diversos aspectos. Em primeiro lugar, o sistema busca melhorar a eficiência e precisão no estoque, garantindo que nenhum produto fique em desfalque ou em excesso. Além disso, visa facilitar a entrada e saída de mercadorias, dando relatórios sobre quais produtos mais vendidos e quais menos vendidos. Por isso o controle de estoque se torna crucial para o sucesso no estabelecimento.
+
+O SCEF desempenha um papel central na realização desses objetivos. Suas funções incluem a consulta do estoque, alerta de produtos em desfalque, comunicação interna eficiente, integração perfeita com a o caixa e o estoque em tempo real. Além disso, o sistema registra informações essenciais sobre a compra de produtos, dando uma visão geral sobre as vendas.
+
+Os atributos não funcionais do SCEF são essenciais para garantir uma experiência do usuário ágil e satisfatória. A velocidade de resposta das interfaces é prioritária, garantindo eficiência no uso do sistema. O modelo de persistência de dados, baseado em sistemas de gerenciamento de banco de dados, armazenará informações críticas de maneira segura. Restrições de design, como regulamentações legais, incluindo a Lei Geral de Proteção de Dados, serão rigorosamente respeitadas. Usabilidade, confiabilidade, segurança e eficiência são atributos de qualidade mantidos para garantir a satisfação dos usuários e o sucesso geral do sistema.
+
+O projeto SCEF é uma iniciativa abrangente que promete melhorar a experiência dos usuários e a eficiência operacional por meio de funções bem definidas e requisitos cuidadosamente considerados. Com objetivos claros e usuários em mente, este sistema é uma solução valiosa que impulsionará a organização para um novo nível de excelência. O SCEF está pronto para transformar a maneira como os estabelecimentos gerenciam seus estoques, proporcionando benefícios significativos para clientes e funcionários.
 
 ## 1.2 Plataforma de desenvolvimento (O equipamento dos desenvolvedores e ferramentas de
 software)
@@ -79,8 +84,7 @@ número possível de usuários.
 
 ### 1.5.1 Modos de operação (Meios de acesso ao sistema/Arquitetura do sistema)
 
-**Modo de operação baseado em interface gráfica de usuário (GUI):** o sistema é acessado por meio de uma interface gráfica interativa, como botões, menus e janelas.
-Exemplo: selecionar itens do menu, passar a compra e visualizar o estoque.
+**Modo de operação baseado em interface gráfica de usuário (GUI):** o sistema é acessado por meio de uma interface gráfica interativa, como botões, menus e janelas. Exemplo: selecionar relatórios, fazer pedidos e visualizar produtos faltantes.
 
 ### 1.5.2 Requisitos de adaptação ao ambiente (Aspectos legais para aderência a legislação,
 ambiente de operação crítica como indústria, automação, protocolos de comunicação
@@ -117,25 +121,23 @@ Descrição
 <tbody style="width: 25%; border: 2px solid black;">
 <tr>
 <td style="'Width: 25%; border: 2px solid black;">
-Caixa
+Caixa(Gerente)
 </td>
 <td style="width: 25%; border: 2px solid black;">
-O caixa vai usar o sistema para dar baixa dos produtos vendidos e para consultar o estoque da loja.
+Os responsáveis pela supervisão e administração do sistema, gerenciando o estoque, preços, relatórios e outras tarefas relacionadas. Os gerentes terão permissões mais amplas, podendo acessar todas as funcionalidades do sistema, incluindo a administração de usuários, relatórios e configurações gerais. Os gerentes usarão o sistema regularmente para monitorar as operações, gerar relatórios e tomar decisões relacionadas ao negócio. Nível de instrução mais elevado, como graduação ou experiência profissional relevante. Proficiência no processo de negócio e proficiência em informática. Amplo conhecimento do processo de negócio, incluindo operações, finanças e relatórios. Devem ter boa proficiência em informática para gerenciar efetivamente o sistema e suas configurações.
 </td>
 </tr>
 
 <tr>
 <td style="width: 25%; border: 2px solid black;">
-Atendentes/Cozinheiro/as
+Atendentes
 </td>
 <td style="width: 25%; border: 2px solid black;">
-Os funcionários responsáveis por receber os pedidos dos clientes e
-gerenciar o processo de preparação e entrega dos lanches. Os atendentes terão
-acesso a funcionalidades adicionais, como confirmar pedidos, atualizar o status
-dos pedidos e gerenciar o estoque. Os atendentes usarão o sistema de forma
-contínua durante o horário de trabalho para gerenciar os pedidos e o fluxo de
+Os funcionários responsáveis por receber os pedidos dos clientes passar o produto para o sistema dar baixa no estoque. Os atendentes terão
+acesso a funcionalidades adicionais, como visualizar estoque e fazer requerimento de produtos. Os atendentes usarão o sistema de forma
+contínua durante o horário de trabalho para gerenciar os produtos e o fluxo de
 trabalho. Nível de instrução médio ou equivalente. Bom conhecimento do processo
-de negócio de atendimento de pedidos de lanches e sejam proficientes em
+de estoque e sejam proficientes em
 informática para realizar suas tarefas diárias.
 </td>
 </tr>
