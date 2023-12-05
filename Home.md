@@ -160,7 +160,7 @@ O sistema se inicia quando o o atendente abre o seu caixa. Caso o cliente ache o
 </tr>
 <tr>
 <td style="width: 25%; border: 2px solid black;">
-<img src=https://github.com/FernandoVass/Engenharia/blob/main/metamodelagemIMG.png?raw=true align=middle>
+<img src=https://github.com/FernandoVass/Engenharia/blob/main/CasoDeUsoFerramenta.png?raw=true align=middle>
 </td>
 </tr>
 <tr>
