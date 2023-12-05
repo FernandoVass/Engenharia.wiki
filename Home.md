@@ -154,7 +154,7 @@ bibliotecas e de sub-sistemas)
 ## 2.2 Requisitos funcionais
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
 
-O sistema se inicia quando o o atendente abre o seu caixa. O cliente pede ou da o produto para o caixa passar. Cliente paga conforme a ferramenta, pega seu produto e vai embora. O sistema da baixa do produto no sistema e envia esses informações para o estoque. Caso produto esteja em estoque,  caixa verifica se tem o produto, o atendente pede para o estoquista buscar a ferramenta. Caixa passa a ferramenta, o sistema da baixa no estoque.
+O sistema se inicia quando o o atendente abre o seu caixa. Caso o cliente ache o produto na loja, ele pega o produto e entrega o produto para o caixa passar. Porém se o cliente não encontrar o produto ele pede ao atendente, que verifica se existe o produto em estoque. Se existir, cliente paga conforme a ferramenta, pega seu produto e vai embora. O sistema da baixa do produto no sistema e envia esses informações para o estoque.
 
 </td>
 </tr>
