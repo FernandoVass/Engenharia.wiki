@@ -163,8 +163,10 @@ O sistema se inicia quando o o atendente abre o seu caixa. Caso o cliente ache o
 <img src=https://github.com/FernandoVass/Engenharia/blob/main/CasoDeUsoFerramenta.png?raw=true align=middle>
 </td>
 </tr>
+
 <tr>
 <td style="width: 25%; border: 2px solid black">
+
 @startuml
 
 top to bottom direction
