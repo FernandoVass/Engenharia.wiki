@@ -153,7 +153,8 @@ bibliotecas e de sub-sistemas)
 ### 2.1.2 Requisitos para interfaces gráficas de usuário (mokups/wireframes)
 ## 2.2 Requisitos funcionais
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
-
+<body>
+<table>
 O sistema se inicia quando o o atendente abre o seu caixa. Caso o cliente ache o produto na loja, ele pega o produto e entrega o produto para o caixa passar. Porém se o cliente não encontrar o produto ele pede ao atendente, que verifica se existe o produto em estoque. Se existir, cliente paga conforme a ferramenta, pega seu produto e vai embora. O sistema da baixa do produto no sistema e envia esses informações para o estoque.
 
 </td>
