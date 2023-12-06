@@ -196,7 +196,6 @@ Sol ..> Card #red;line:red;text:red : <Include>
 </tr>
 </tbody>
 </table>
-
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
 #### 2.2.2.1 Caso de Uso expandido "Solicitar Ferramenta":
@@ -380,7 +379,6 @@ das associações, Multiplicidades e Atributos)
 <td style="width: 25%; border: 2px solid black;">
 <img src=https://github.com/FernandoVass/Engenharia/blob/main/modeloConceitual.png?raw=true align=middle>
 </td>
-</tr>
 </tr>
 <tr>
 <td style="width: 25%; border: 2px solid black">
