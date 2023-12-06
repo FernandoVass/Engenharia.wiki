@@ -378,6 +378,91 @@ modelo de persistência)
 ## 2.4 Objetos/Classes
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes
 das associações, Multiplicidades e Atributos)
+<body>
+<table>
+</tr>
+<tr>
+<td style="width: 25%; border: 2px solid black;">
+<img src=https://github.com/FernandoVass/Engenharia/blob/main/modeloConceitual.png?raw=true align=middle>
+</td>
+</tr>
+
+<tr>
+<td style="width: 25%; border: 2px solid black">
+
+@startuml
+
+!theme carbon-gray
+
+' Definindo as classes
+
+class Loja {
+  - endereco: String
+  - nome: String
+  - bairro: string
+}
+
+class Atendente {
+  - nome: String
+}
+
+class Funcionario {
+  - nome: String
+  - crachá: Int
+  - cargo: String
+  - horario: time
+}
+
+class Estoque{
+  - tamanho: Double
+  - produtos: string
+}
+
+class Caixa {
+  - nome: String
+  - setor: String
+}
+
+class Pagamento {
+  - valor: Double
+}
+
+class Cartao {
+  - numero: String
+  - bandeira: String
+}
+
+class Recibo {
+  - numero: String
+}
+Class Dinheiro{
+  - Real : Double
+}
+
+' Relações de associação com multiplicidades e direções
+
+Atendente "1" -- "*" Funcionario : trabalha>
+Atendente "1" -- "*" Loja :>
+Funcionario "1" -- "*" Estoque : Produtos>
+Caixa "1" -- "*" Pagamento:>
+Caixa "1" -- "*" Loja:>
+Cartao "1" -- "*" Recibo:>
+Dinheiro "1" -- "*" Recibo:>
+
+
+
+' Relações de generalização/especialização
+Funcionario <|-- Atendente
+Funcionario <|-- Caixa
+Pagamento "1" <|-- "*" Cartao : utiliza >
+Pagamento "1" <|-- "*" Dinheiro : utiliza >
+
+@enduml
+</td>
+</tr>
+</tbody>
+</table>
+
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso
 (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).
 2.4.3 Contratos (das Operações do DSS)
