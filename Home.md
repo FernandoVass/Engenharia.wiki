@@ -263,7 +263,7 @@ Sol ..> Card #red;line:red;text:red : <Include>
         </tr>
         <tr>
               <td>
-                  6 - No passo 2 e 4 o cliente desiste do pedido.
+                  6 - No passo 2 e 5 o cliente desiste do pedido.
               </td>
               <td>
               _                             
@@ -271,7 +271,7 @@ Sol ..> Card #red;line:red;text:red : <Include>
           </tr>
         <tr>
             <td>
-              7 - No passo 4 não consegue pagar
+              7 - No passo 5 não consegue pagar
             </td>
             <td>
               _                             
@@ -279,7 +279,7 @@ Sol ..> Card #red;line:red;text:red : <Include>
         </tr>
         <tr>
             <td>
-              8 - No passo 2 não tem o produto
+              8 - No passo 3 não tem o produto
             </td>
             <td>
               _                             
