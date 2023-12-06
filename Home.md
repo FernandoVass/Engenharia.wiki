@@ -205,7 +205,72 @@ Sol ..> Card #red;line:red;text:red : <Include>
 
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
-#### 2.2.2.1 Caso de Uso expandido "Solicitar Lanche":
+#### 2.2.2.1 Caso de Uso expandido "Solicitar Ferramenta":
+<table role="table"> 
+      <thead>
+          <tr><th>
+              Ação do Ator
+          </th>
+          <th>
+              Resposta do Sistema
+          </th>
+      </tr></thead>
+      <tbody>
+          <tr>
+              <td>
+                  1 - Chegar no balcão para atendimento
+              </td>
+              <td>
+              _                             
+              </td>
+          </tr>
+          <tr>
+            <td>
+              2 - Solicitar lanche do cardápio e, ou bebida
+            </td>
+            <td>
+              3 - Informar valor do pedido
+            </td>
+         </tr>
+         <tr>
+            <td>
+              4 - Pagar o pedido
+            </td>
+            <td>
+              5 - Fornecer recibo
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+              Exceções:
+            </td>
+        </tr>
+        <tr>
+              <td>
+                  6 - No passo 2 e 4 o cliente desiste do pedido.
+              </td>
+              <td>
+              _                             
+              </td>
+          </tr>
+        <tr>
+            <td>
+              7 - No passo 4 não consegue pagar
+            </td>
+            <td>
+              _                             
+            </td>
+        </tr>
+        <tr>
+            <td>
+              8 - No passo 2 não tem o lanche
+            </td>
+            <td>
+              _                             
+            </td>
+        </tr>
+      </tbody>
+  </table>
 #### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar
 Lanche, Item 2.2.2.1:
 ## 2.3 Requisitos não-funcionais
