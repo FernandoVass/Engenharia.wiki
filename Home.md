@@ -106,7 +106,7 @@ específicos)
 ## 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades
 no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
 ## Principais características dos grupos de usuários esperados:
-
+</tr>
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!--
 Aplicando Azul Marinho em todo o conteúdo da tabela -->;
 <thead style="width: 25%; border: 2px solid black;">
@@ -125,7 +125,6 @@ Caixa(Gerente)
 <td style="width: 25%; border: 2px solid black;">
 Os responsáveis pela supervisão e administração do sistema, gerenciando o estoque, preços, relatórios e outras tarefas relacionadas. Os gerentes terão permissões mais amplas, podendo acessar todas as funcionalidades do sistema, incluindo a administração de usuários, relatórios e configurações gerais. Os gerentes usarão o sistema regularmente para monitorar as operações, gerar relatórios e tomar decisões relacionadas ao negócio. Nível de instrução mais elevado, como graduação ou experiência profissional relevante. Proficiência no processo de negócio e proficiência em informática. Amplo conhecimento do processo de negócio, incluindo operações, finanças e relatórios. Devem ter boa proficiência em informática para gerenciar efetivamente o sistema e suas configurações.
 </td>
-</tr>
 </tr>
 <tr>
 <td style="width: 25%; border: 2px solid black;">
