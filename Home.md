@@ -226,18 +226,27 @@ Sol ..> Card #red;line:red;text:red : <Include>
           </tr>
           <tr>
             <td>
-              2 - Solicitar lanche do cardápio e, ou bebida
+              2 - Solicitar Ferramenta
             </td>
             <td>
-              3 - Informar valor do pedido
+              3 - Informar quantidade no estoque
             </td>
          </tr>
          <tr>
             <td>
-              4 - Pagar o pedido
+              -
             </td>
             <td>
-              5 - Fornecer recibo
+              5 - Informar Valor
+            </td>
+            <td>
+               6- Pagar Produto
+            </td>
+             <td>
+               7- Dar baixa no estoque
+            </td>
+             <td>
+                8 - Emitir Recibo
             </td>
         </tr>
         <tr>
@@ -263,7 +272,7 @@ Sol ..> Card #red;line:red;text:red : <Include>
         </tr>
         <tr>
             <td>
-              8 - No passo 2 não tem o lanche
+              8 - No passo 2 não tem o produto
             </td>
             <td>
               _                             
