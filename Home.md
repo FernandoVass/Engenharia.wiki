@@ -291,7 +291,6 @@ Sol ..> Card #red;line:red;text:red : <Include>
 Ferrmenta, Item 2.2.2.1:
 <body>
 <table>
-</tr>
 <tr>
 <td style="width: 25%; border: 2px solid black;">
 <img src=https://github.com/FernandoVass/Engenharia/blob/main/CasoDeUsoExpandido.png?raw=true align=middle>
@@ -370,6 +369,7 @@ stop
 </tr>
 </tbody>
 </table>
+
 ## 2.3 Requisitos não-funcionais
 ### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou
 impressão de relatórios)
