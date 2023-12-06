@@ -461,11 +461,10 @@ Pagamento "1" <|-- "*" Dinheiro : utiliza >
 
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso
 (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).
-
-2.4.3 Contratos (das Operações do DSS)
-2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das
+### 2.4.3 Contratos (das Operações do DSS)
+### 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das
 associações, Multiplicidades, Atributos e Métodos).
-3 Análise de UCP
+# 3 Análise de UCP
 IEEE Std. 830 – 1993. IEEE Recommended Practice for Software Requirements Specifications.
 IEEE ISO/IEC/IEEE 29148 – 2011. IEEE Systems and software engineering — Life cycle processes
 
