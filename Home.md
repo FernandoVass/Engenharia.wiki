@@ -140,6 +140,7 @@ informática para realizar suas tarefas diárias.
 </tr>
 </tbody>
 </table>
+
 ## 1.8 Restrições (Lei Geral de proteção de dados, etc...)
 ## 1.9 Hipóteses de trabalho (Sistema operacional, versão de ferramentas de software, licenças de
 bibliotecas e de sub-sistemas)
@@ -196,6 +197,7 @@ Sol ..> Card #red;line:red;text:red : <Include>
 </tr>
 </tbody>
 </table>
+
 ### 2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de Atividades)
 
 #### 2.2.2.1 Caso de Uso expandido "Solicitar Ferramenta":
@@ -282,7 +284,7 @@ Sol ..> Card #red;line:red;text:red : <Include>
   </table>
 
 #### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar
-Ferrmenta, Item 2.2.2.1:
+Ferramenta, Item 2.2.2.1:
 <body>
 <table>
 <tr>
@@ -363,6 +365,7 @@ stop
 </tr>
 </tbody>
 </table>
+
 ## 2.3 Requisitos não-funcionais
 ### 2.3.1 Requisitos de desempenho (Velocidade de banda, tempo de resposta das interfaces e/ou
 impressão de relatórios)
@@ -458,6 +461,7 @@ Pagamento "1" <|-- "*" Dinheiro : utiliza >
 
 ### 2.4.2 DSS – Diagramas de Sequência do Sistema (Eventos e Operações) de Casos de Uso
 (denotando as mensagens entre os objetos do domínio para atender ao Caso de Uso).
+
 2.4.3 Contratos (das Operações do DSS)
 2.4.4 Classes de Implementação - Diagrama de Classes (Classes, Associações, nomes das
 associações, Multiplicidades, Atributos e Métodos).
