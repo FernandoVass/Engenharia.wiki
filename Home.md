@@ -142,7 +142,6 @@ informática para realizar suas tarefas diárias.
 </tr>
 </tbody>
 </table>
-<tr>
 ## 1.8 Restrições (Lei Geral de proteção de dados, etc...)
 ## 1.9 Hipóteses de trabalho (Sistema operacional, versão de ferramentas de software, licenças de
 bibliotecas e de sub-sistemas)
