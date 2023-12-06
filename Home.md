@@ -162,6 +162,7 @@ O sistema se inicia quando o o atendente abre o seu caixa. Caso o cliente ache o
 </td>
 </tr>
 
+<tr>
 <td style="width: 25%; border: 2px solid black">
 
 @startuml
@@ -195,6 +196,7 @@ Atend -left- At #blue;line:blue;line.bold;text:blue
 Sol ..> Card #red;line:red;text:red : <Include>
 @enduml
 </td>
+</tr>
 </tbody>
 </table>
 
