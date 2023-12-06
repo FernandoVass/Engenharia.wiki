@@ -157,7 +157,6 @@ bibliotecas e de sub-sistemas)
 <table>
 O sistema se inicia quando o o atendente abre o seu caixa. Caso o cliente ache o produto na loja, ele pega o produto e entrega o produto para o caixa passar. Porém se o cliente não encontrar o produto ele pede ao atendente, que verifica se existe o produto em estoque. Se existir, cliente paga conforme a ferramenta, pega seu produto e vai embora. O sistema da baixa do produto no sistema e envia esses informações para o estoque.
 
-</td>
 </tr>
 <tr>
 <td style="width: 25%; border: 2px solid black;">
@@ -287,6 +286,7 @@ Sol ..> Card #red;line:red;text:red : <Include>
         </tr>
       </tbody>
   </table>
+
 #### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar
 Lanche, Item 2.2.2.1:
 ## 2.3 Requisitos não-funcionais
