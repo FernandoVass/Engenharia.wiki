@@ -377,7 +377,6 @@ modelo de persistência)
 das associações, Multiplicidades e Atributos)
 <body>
 <table>
-</tr>
 <tr>
 <td style="width: 25%; border: 2px solid black;">
 <img src=https://github.com/FernandoVass/Engenharia/blob/main/modeloConceitual.png?raw=true align=middle>
