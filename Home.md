@@ -9,7 +9,6 @@ width="70"
 height="85"/>
 </td>
 </tr>
-<tr>
 </tbody>
 
 ## ESCOLA POLITÉCNICA
