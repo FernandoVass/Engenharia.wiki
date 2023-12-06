@@ -239,14 +239,23 @@ Sol ..> Card #red;line:red;text:red : <Include>
             <td>
               5 - Informar Valor
             </td>
+            </tr>
+             <tr>
             <td>
                6- Pagar Produto
             </td>
              <td>
-               7- Dar baixa no estoque
+               7- Emitir Recibo
             </td>
+             </tr>
+               <tr>
+                <td> 
+                  -
+                 </td>
+                 </tr>
+                <tr>
              <td>
-                8 - Emitir Recibo
+                8 - Dar baixa no estoque
             </td>
         </tr>
         <tr>
