@@ -189,10 +189,10 @@ usecase/ (Pagar) as Pag
 Cli -right- Ag #blue;line:blue;line.bold;text:blue
 Cli -right- Prod #blue;line:blue;line.bold;text:blue
 Cli -right- Pag #blue;line:blue;line.bold;text:blue
-Cli -left- Ent #blue;line:blue;line.bold;text:blue
 Cli -right- Sol #blue;line:blue;line.bold;text:blue
 Ag ..> Sol #red;line:red;text:red : <extends>
 Atend -right- Card #blue;line:blue;line.bold;text:blue
+Atend -left- Ent #blue;line:blue;line.bold;text:blue
 (At) <|-- (Ent) #orange;line:orange;line.bold;text:orange
 Caixa -left- Pag #blue;line:blue;line.bold;text:blue
 Atend -left- At #blue;line:blue;line.bold;text:blue
