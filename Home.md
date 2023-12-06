@@ -106,7 +106,6 @@ específicos)
 ## 1.7 Características dos usuários (identificação da formação dos usuários para suas especialidades
 no uso do sistema, tal como ensino-médio, graduação, especialista, engenheiro, doutor, etc...)
 ## Principais características dos grupos de usuários esperados:
-</tr>
 <table style="border-collapse: collapse; width: 100%; color: #000080;"> <!--
 Aplicando Azul Marinho em todo o conteúdo da tabela -->;
 <thead style="width: 25%; border: 2px solid black;">
